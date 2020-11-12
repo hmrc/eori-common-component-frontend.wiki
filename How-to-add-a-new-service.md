@@ -28,7 +28,7 @@ ECC will append a `status` parameter to the `feedBack` url to provide some addit
 
 E.g. 
 ```
-<a href="/new-service/feedback?status=Processing" class="button" role="button" id="continue">More about New Service</a>
+<a href="/new-service/feedback?status=Processing" id="continue">More about New Service</a>
 ```
 
 # Add configuration for each environment
