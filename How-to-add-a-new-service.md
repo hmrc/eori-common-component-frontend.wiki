@@ -1,4 +1,3 @@
-# How to add a new service
 This article details the configuration needed to add support for enroling to a new HMRC service to the EORI Comment Component (ECC).
 
 # Configuration values required
